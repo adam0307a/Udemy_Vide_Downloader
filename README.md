@@ -1,9 +1,8 @@
-n
-
-A modern Microsoft Edge browser extension for downloading Udemy course videos and transcripts.
+A modern Microsoft Edge , Brave , Chrome , chromium based browser extension for downloading Udemy course videos and transcripts.
 
 ![Version](https://img.shields.io/badge/version-3.1.4-blue)
 ![Edge](https://img.shields.io/badge/browser-Microsoft%20Edge-0078D7)
+<img width="1346" height="861" alt="image" src="https://github.com/user-attachments/assets/7c728b4f-8be9-4e84-92e1-17b5c467017c" />
 
 ## ✨ Features
 
